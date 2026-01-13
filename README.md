@@ -6,7 +6,7 @@
 Collection of libc functions re-implemented in 64-bit x86 assembly (with tests).  
 ![example](example.webp)
 
-Subject: [en.subject.pdf](https://codeberg.org/theo-guerin-42-cursus/libasm/raw/branch/main/en.subject.pdf)
+Subject: ![en.subject.pdf](en.subject.pdf)
 
 ## Functions
 
@@ -16,9 +16,9 @@ Subject: [en.subject.pdf](https://codeberg.org/theo-guerin-42-cursus/libasm/raw/
 - ft_write (man 2 write)
 - ft_read (man 2 read)
 - ft_strdup (man 3 strdup)
-- ft_atoi_base ([c4](https://codeberg.org/theo-guerin-42-cursus/libasm/raw/branch/main/c4.pdf#chapter.8))
-- ft_list_push_front ([c12](https://codeberg.org/theo-guerin-42-cursus/libasm/raw/branch/main/c12.pdf#chapter.4))
-- ft_list_size ([c12](https://codeberg.org/theo-guerin-42-cursus/libasm/raw/branch/main/c12.pdf#chapter.5))
+- ft_atoi_base (![c4](c4.pdf#chapter.8))
+- ft_list_push_front (![c12](c12.pdf#chapter.4))
+- ft_list_size (![c12](c12.pdf#chapter.5))
 
 ## Requirements
 
