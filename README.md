@@ -16,9 +16,9 @@ Subject: ![en.subject.pdf](en.subject.pdf)
 - ft_write (man 2 write)
 - ft_read (man 2 read)
 - ft_strdup (man 3 strdup)
-- ft_atoi_base (![c4](c4.pdf#chapter.8))
-- ft_list_push_front (![c12](c12.pdf#chapter.4))
-- ft_list_size (![c12](c12.pdf#chapter.5))
+- ft_atoi_base (![c4](c4.pdf?raw=1#chapter.8))
+- ft_list_push_front (![c12](c12.pdf?raw=1#chapter.4))
+- ft_list_size (![c12](c12.pdf?raw=1#chapter.5))
 
 ## Requirements
 
@@ -28,6 +28,6 @@ Subject: ![en.subject.pdf](en.subject.pdf)
 
 ## Usage
 
-- Clone the repo: `git clone https://codeberg.org/theo-guerin-42-cursus/libasm.git`
+- Clone the repo: `git clone https://github.com/theo-guerin-42-cursus/libasm.git`
 - Build the library and tests: `make` or `make bonus`
 - Run the tests: `./test`
